@@ -1,0 +1,15 @@
+Data Cleaning Summary
+=====================
+
+Original rows: 48895
+Rows after dedup: 48895
+Columns: id, name, host_id, host_name, neighbourhood_group, neighbourhood, latitude, longitude, room_type, price, minimum_nights, number_of_reviews, last_review, reviews_per_month, calculated_host_listings_count, availability_365
+All lat/lon in expected NYC range.
+Cleaned rows saved: 48895
+Imputation summary saved to: AB_NYC_2019_impute_summary.csv
+Outliers (IQR) saved to: AB_NYC_2019_outliers.csv
+
+Recommendations:
+- Review/impute missing columns based on domain knowledge (especially review_scores, host-related fields).
+- Investigate flagged outlier rows and confirm whether they are data errors or valid extreme values.
+- Confirm lat/lon outlier removal threshold if your area of interest is larger/smaller.

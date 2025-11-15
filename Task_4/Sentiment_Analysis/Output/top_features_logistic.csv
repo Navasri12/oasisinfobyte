@@ -1,0 +1,91 @@
+class,feature,coef
+negative,terrorist,8.586377300705161
+negative,poor,8.15760424971162
+negative,scam,7.781645537935619
+negative,hate,7.323499086457961
+negative,bad,7.141833583777916
+negative,fake,7.08707704588537
+negative,war,7.054769621394905
+negative,attack,7.048191581866029
+negative,killed,6.900748446054621
+negative,hatred,6.794747719365967
+negative,hell,6.6045038848184605
+negative,failed,6.528521170459736
+negative,ban,6.377615450497563
+negative,fraud,6.34947481431743
+negative,kill,6.308226350271332
+negative,terrorism,6.249372346762858
+negative,poverty,6.221903433926985
+negative,wrong,6.209127925215667
+negative,stupid,6.19489385944743
+negative,worst,6.183165148307372
+negative,destroy,6.113937705554376
+negative,shame,6.05945763145521
+negative,unemployment,5.823982569088354
+negative,idiot,5.754595423641206
+negative,death,5.745470857557379
+negative,failure,5.740836469828805
+negative,violation,5.734114586443015
+negative,abuse,5.691020636673264
+negative,destroyed,5.646330384330524
+negative,disaster,5.566907872242411
+neutral,modi,2.5664540172725165
+neutral,please stop,2.0094722326400203
+neutral,extradition case,1.6945302188361677
+neutral,asat successfully,1.456063985311016
+neutral,successfully targeted,1.392868947801791
+neutral,targeted live,1.3709294516726789
+neutral,address public,1.362436715863579
+neutral,court hearing,1.2988682553213209
+neutral,asat capability,1.159852183367827
+neutral,protects,1.1556961518647697
+neutral,bind,1.1524979557787842
+neutral,kickstart,1.1320312581294618
+neutral,assist,1.1057800218569789
+neutral,expect modi,1.1046839343764918
+neutral,nda seat,1.1011462441452184
+neutral,ca,1.070987244987293
+neutral,name elite,1.0667456137641071
+neutral,transforming,1.0663918903261547
+neutral,coz modi,1.0383426039388173
+neutral,modimodi,1.0319032182543688
+neutral,entered name,1.0269823230712853
+neutral,vot,1.0187559205630041
+neutral,satellite low,1.0175007538343075
+neutral,modi life,1.0164543451383596
+neutral,right announce,1.0160580438117544
+neutral,antisatellite capability,1.0145012730387646
+neutral,weapon asat,1.0116615704025862
+neutral,jawan contest,1.0098330929848598
+neutral,get seat,1.009182642056476
+neutral,inflation,0.9808171413332752
+positive,great,10.202615042971102
+positive,best,9.555369815870685
+positive,like,8.728375518641224
+positive,win,8.473893398973752
+positive,party,8.223278981991538
+positive,good,8.13548125286709
+positive,love,8.051693348945149
+positive,congratulation,7.364250820799299
+positive,success,7.26748955095645
+positive,proud,7.198770461498783
+positive,better,7.194351228020213
+positive,successful,7.053300635220252
+positive,thanks,7.040006679688627
+positive,happy,6.912271911290587
+positive,credit,6.762967445334671
+positive,please,6.739205591903639
+positive,yes,6.732301168914395
+positive,support,6.676357367368073
+positive,super,6.626890008215409
+positive,free,6.538311512195181
+positive,strong,6.398127042759406
+positive,friend,6.258205543685539
+positive,rich,6.137677731715037
+positive,hope,6.0397872543225315
+positive,true,5.932597334550075
+positive,dear,5.805463541944712
+positive,well,5.718355116043741
+positive,kind,5.642560647188119
+positive,wow,5.576966368295154
+positive,hand,5.522885138139739

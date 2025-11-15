@@ -1,0 +1,8 @@
+Cluster 0: Low-paying customers → offer upgrades and bundles.
+Cluster 0: Long-term customers → loyalty rewards.
+Cluster 1: High-paying premium customers → upsell new plans.
+Cluster 1: New customers → welcome offers & onboarding.
+Cluster 2: High-paying premium customers → upsell new plans.
+Cluster 2: Long-term customers → loyalty rewards.
+Cluster 3: Low-paying customers → offer upgrades and bundles.
+Cluster 3: New customers → welcome offers & onboarding.

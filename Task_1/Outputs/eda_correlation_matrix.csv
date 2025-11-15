@@ -1,0 +1,7 @@
+,Customer Reference ID,Purchase Amount (USD),Review Rating,__revenue,__quantity,__price
+Customer Reference ID,1.0,0.0200097067309286,-0.005269795562720899,0.0200097067309286,,
+Purchase Amount (USD),0.0200097067309286,1.0,0.04513541581111771,1.0,,
+Review Rating,-0.005269795562720899,0.04513541581111771,1.0,0.04513541581111773,,
+__revenue,0.0200097067309286,1.0,0.04513541581111773,1.0,,
+__quantity,,,,,,
+__price,,,,,,

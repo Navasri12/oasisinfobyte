@@ -1,0 +1,4 @@
+Consider tracking customer lifetime value (LTV) and cohort retention if not tracked.
+Segment top customers (top 10%) for loyalty offers and personalized campaigns.
+Promote best-selling SKUs and analyze underperformers for discounting / discontinuation.
+'Purchase Amount (USD)' used as source of transaction revenue; ensure it's consistent and inclusive of taxes/shipping if relevant.

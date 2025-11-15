@@ -1,0 +1,4 @@
+Linear Regression House Price Prediction Report
+=================================================
+Mean Squared Error (MSE): 1754318687330.6643
+R Score: 0.6529242642153184
